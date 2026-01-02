@@ -1,0 +1,50 @@
+﻿  main.cpp
+D:\r\nwc\D\test\VisualStudio1\NEW\VC\Tools\MSVC\14.44.35207\include\filesystem(12): warning STL4038: The contents of <filesystem> are available only with C++17 or later.
+  todo_list.cpp
+G:\r\todolist\todo_list.h(12,21): error C2039: "filesystem": 不是 "std" 的成员
+  (编译源文件“main.cpp”)
+      D:\r\nwc\D\test\VisualStudio1\NEW\VC\Tools\MSVC\14.44.35207\include\functional(31,1):
+      参见“std”的声明
+  
+G:\r\todolist\todo_list.h(12,21): error C2878: “filesystem”: 该名称的命名空间或类不存在
+  (编译源文件“main.cpp”)
+  
+D:\r\nwc\D\test\VisualStudio1\NEW\VC\Tools\MSVC\14.44.35207\include\filesystem(12): warning STL4038: The contents of <filesystem> are available only with C++17 or later.
+G:\r\todolist\todo_list.h(12,21): error C2039: "filesystem": 不是 "std" 的成员
+  (编译源文件“todo_list.cpp”)
+      D:\r\nwc\D\test\VisualStudio1\NEW\VC\Tools\MSVC\14.44.35207\include\functional(31,1):
+      参见“std”的声明
+  
+G:\r\todolist\todo_list.h(12,21): error C2878: “filesystem”: 该名称的命名空间或类不存在
+  (编译源文件“todo_list.cpp”)
+  
+G:\r\todolist\todo_list.cpp(28,40): warning C4566: 由通用字符名称“\u2713”表示的字符不能在当前代码页(936)中表示出来
+G:\r\todolist\todo_list.cpp(29,42): warning C4566: 由通用字符名称“\u23F3”表示的字符不能在当前代码页(936)中表示出来
+G:\r\todolist\todo_list.cpp(37,35): warning C4566: 由通用字符名称“\u26A1”表示的字符不能在当前代码页(936)中表示出来
+G:\r\todolist\todo_list.cpp(53,16): warning C4566: 由通用字符名称“\u26A0”表示的字符不能在当前代码页(936)中表示出来
+G:\r\todolist\todo_list.cpp(53,16): warning C4566: 由通用字符名称“\uFE0F”表示的字符不能在当前代码页(936)中表示出来
+G:\r\todolist\todo_list.cpp(91,5): error C2653: “fs”: 不是类或命名空间名称
+G:\r\todolist\todo_list.cpp(91,9): error C2065: “path”: 未声明的标识符
+G:\r\todolist\todo_list.cpp(91,14): error C2146: 语法错误: 缺少“;”(在标识符“dir_path”的前面)
+G:\r\todolist\todo_list.cpp(91,14): error C3861: “dir_path”: 找不到标识符
+G:\r\todolist\todo_list.cpp(92,10): error C2653: “fs”: 不是类或命名空间名称
+G:\r\todolist\todo_list.cpp(92,21): error C2065: “dir_path”: 未声明的标识符
+G:\r\todolist\todo_list.cpp(92,14): error C3861: “exists”: 找不到标识符
+G:\r\todolist\todo_list.cpp(93,9): error C2653: “fs”: 不是类或命名空间名称
+G:\r\todolist\todo_list.cpp(93,30): error C2065: “dir_path”: 未声明的标识符
+G:\r\todolist\todo_list.cpp(93,13): error C3861: “create_directory”: 找不到标识符
+G:\r\todolist\todo_list.cpp(97,23): error C2065: “dir_path”: 未声明的标识符
+G:\r\todolist\todo_list.cpp(563,22): warning C4566: 由通用字符名称“\u26A0”表示的字符不能在当前代码页(936)中表示出来
+G:\r\todolist\todo_list.cpp(563,22): warning C4566: 由通用字符名称“\uFE0F”表示的字符不能在当前代码页(936)中表示出来
+G:\r\todolist\todo_list.cpp(547,14): error C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+G:\r\todolist\todo_list.cpp(552,14): error C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+G:\r\todolist\todo_list.cpp(558,18): error C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+G:\r\todolist\todo_list.cpp(685,5): error C2360: “new_priority”的初始化操作由“case”标签跳过
+      G:\r\todolist\todo_list.cpp(679,18):
+      参见“new_priority”的声明
+  
+G:\r\todolist\todo_list.cpp(685,5): error C2360: “priority_choice”的初始化操作由“case”标签跳过
+      G:\r\todolist\todo_list.cpp(678,13):
+      参见“priority_choice”的声明
+  
+  正在生成代码...
